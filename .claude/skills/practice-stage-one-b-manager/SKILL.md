@@ -67,3 +67,7 @@ Always, in every project:
 - Any new access: accounts, API keys, permissions, network hosts, repositories.
 - Any private or personal data: collecting, storing, sharing or moving it.
 - Any action that is public, irreversible, or outside the boundaries above.
+
+## Project facts (read from this repo's own files; anything not listed here is unknown, do not assume it)
+
+- The repo root holds compiled output only (index.html plus hashed bundles such as index-*.js, data-*.js, audio-*.js, vendor-*.js and a .css file); no source, no package.json. Hand-editing hashed bundles is fragile: ask the manager to report that the source is not in this repo instead of guessing. No package.json, so there is no build, lint or test command to run. Check changes by serving the folder (python3 -m http.server) and reading it in a browser at a phone width (390x844) before and after, and list exactly which files changed.
